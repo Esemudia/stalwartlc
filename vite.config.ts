@@ -13,6 +13,8 @@ export default defineConfig(({ mode }) => {
   return {
     base: process.env.FIGMA_PUBLIC_URL ? `${process.env.FIGMA_PUBLIC_URL}/` : '/',
     build: {
+      target: ['es2020', 'safari14', 'chrome87', 'firefox78', 'edge88'],
+      cssTarget: ['safari14', 'chrome87', 'firefox78', 'edge88'],
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
     },
