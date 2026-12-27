@@ -1068,7 +1068,7 @@ export default function HomePage() {
         </section>
 
         {/* ── CLIENT ENDORSEMENTS ─────────────────────────────────────────────── */}
-        <section
+        {/* <section
           id="testimonials"
           className="py-24 lg:py-32"
           style={{
@@ -1138,7 +1138,7 @@ export default function HomePage() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* ── CONTACT & CONSULTATION SECTION ──────────────────────────────────── */}
         <section
